@@ -1,0 +1,15 @@
+body{
+    background-color: gray;
+}
+h1{
+    color: rgb(124, 4, 4);
+    background-color: pink;
+}
+.same{
+    color: green;
+    background-color:cornsilk;
+}
+.inline{
+    color:brown;
+    background-color: white; 
+}
